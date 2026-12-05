@@ -1,0 +1,740 @@
+{
+  "studio": {
+    "name": "Arch Studios",
+    "tagline": "Crafting with care.",
+    "phone": "+91 82400 18910",
+    "phoneHref": "+918240018910",
+    "whatsapp": "918240018910",
+    "email": "info@archstudios.co.in",
+    "addresses": [
+      {
+        "name": "Newtown studio",
+        "address": "Little Complex, Lalkuthi, Newtown, Kolkata 700136"
+      },
+      {
+        "name": "Gariahat studio",
+        "address": "12A Panditya Place, Gariahat, Kolkata 700029"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "ozark-forest-and-folklore",
+      "title": "Ozark · Forest & Folklore",
+      "type": "Hospitality",
+      "location": "Purulia, West Bengal",
+      "year": 2024,
+      "status": "Built",
+      "cover": "ozark-hotels-forest-folklore-2",
+      "description": "A retreat shaped by its landscape. Winding stone paths, bamboo details and generous green spaces make room for a slower rhythm of life.",
+      "client": "Aryan Raj",
+      "featured_rank": 1,
+      "images": [
+        {
+          "id": "ozark-hotels-forest-folklore-0",
+          "caption": "Landscape plan · Ozark · Forest & Folklore",
+          "stage": "Drawn"
+        },
+        {
+          "id": "ozark-hotels-forest-folklore-1",
+          "caption": "Built landscape · Ozark · Forest & Folklore",
+          "stage": "Built"
+        },
+        {
+          "id": "ozark-hotels-forest-folklore-2",
+          "caption": "Built landscape · Ozark · Forest & Folklore",
+          "stage": "Built"
+        },
+        {
+          "id": "ozark-hotels-forest-folklore-3",
+          "caption": "Built landscape · Ozark · Forest & Folklore",
+          "stage": "Built"
+        },
+        {
+          "id": "ozark-hotels-forest-folklore-4",
+          "caption": "Built landscape · Ozark · Forest & Folklore",
+          "stage": "Built"
+        },
+        {
+          "id": "ozark-hotels-forest-folklore-5",
+          "caption": "Built landscape · Ozark · Forest & Folklore",
+          "stage": "Built"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/ozark-hotels-forest-folklore/"
+    },
+    {
+      "slug": "villa-verve",
+      "title": "Villa Verve",
+      "type": "Residential",
+      "location": "Sonarpur, Kolkata",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "exterior-0",
+      "description": "A contemporary urban bungalow with a quiet presence. Layered balconies and warm materials bring character to a compact city home.",
+      "client": "Protap Mukherjee",
+      "featured_rank": 2,
+      "images": [
+        {
+          "id": "exterior-0",
+          "caption": "Design visualisation · Villa Verve",
+          "stage": "Rendered"
+        },
+        {
+          "id": "exterior-1",
+          "caption": "Design visualisation · Villa Verve",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/exterior/"
+    },
+    {
+      "slug": "warm-living-rooms",
+      "title": "Warm Living Rooms",
+      "type": "Interiors",
+      "location": "Location on request",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "all-white-interior-design-0",
+      "description": "Soft light, tactile materials and a restrained palette create living spaces that feel welcoming from the first moment.",
+      "client": "Mehmet Armande",
+      "featured_rank": 3,
+      "images": [
+        {
+          "id": "all-white-interior-design-0",
+          "caption": "Design visualisation · Warm Living Rooms",
+          "stage": "Rendered"
+        },
+        {
+          "id": "all-white-interior-design-1",
+          "caption": "Design visualisation · Warm Living Rooms",
+          "stage": "Rendered"
+        },
+        {
+          "id": "all-white-interior-design-2",
+          "caption": "Design visualisation · Warm Living Rooms",
+          "stage": "Rendered"
+        },
+        {
+          "id": "all-white-interior-design-3",
+          "caption": "Design visualisation · Warm Living Rooms",
+          "stage": "Rendered"
+        },
+        {
+          "id": "all-white-interior-design-4",
+          "caption": "Design visualisation · Warm Living Rooms",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/all-white-interior-design/"
+    },
+    {
+      "slug": "vedanta-villa",
+      "title": "Vedanta Villa",
+      "type": "Residential",
+      "location": "Pune, Maharashtra",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "vedanta-villa-timeless-living-0",
+      "description": "A private home conceived around light, greenery and everyday rituals. Open spaces connect a considered interior to the landscape beyond.",
+      "client": "Ashok Ganguly",
+      "featured_rank": 4,
+      "images": [
+        {
+          "id": "vedanta-villa-timeless-living-0",
+          "caption": "Design visualisation · Vedanta Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "vedanta-villa-timeless-living-1",
+          "caption": "Design visualisation · Vedanta Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "vedanta-villa-timeless-living-2",
+          "caption": "Design visualisation · Vedanta Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "vedanta-villa-timeless-living-3",
+          "caption": "Design visualisation · Vedanta Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "vedanta-villa-timeless-living-4",
+          "caption": "Design visualisation · Vedanta Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "vedanta-villa-timeless-living-5",
+          "caption": "Design visualisation · Vedanta Villa",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/vedanta-villa-timeless-living/"
+    },
+    {
+      "slug": "ias-residency",
+      "title": "IAS Residency",
+      "type": "Interiors",
+      "location": "Newtown, Kolkata",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "importance-of-lighting-in-interior-design-0",
+      "description": "A restful bedroom with carefully integrated storage, warm lighting and a calm material palette. Every detail makes everyday living a little easier.",
+      "client": "Tapas Dutta",
+      "featured_rank": 5,
+      "images": [
+        {
+          "id": "importance-of-lighting-in-interior-design-0",
+          "caption": "Design visualisation · IAS Residency",
+          "stage": "Rendered"
+        },
+        {
+          "id": "importance-of-lighting-in-interior-design-1",
+          "caption": "Design visualisation · IAS Residency",
+          "stage": "Rendered"
+        },
+        {
+          "id": "importance-of-lighting-in-interior-design-2",
+          "caption": "Design visualisation · IAS Residency",
+          "stage": "Rendered"
+        },
+        {
+          "id": "importance-of-lighting-in-interior-design-3",
+          "caption": "Design visualisation · IAS Residency",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/importance-of-lighting-in-interior-design/"
+    },
+    {
+      "slug": "jimsh-landscape",
+      "title": "JIMSH Landscape",
+      "type": "Landscape",
+      "location": "Sodepur, West Bengal",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "landscape-0",
+      "description": "A restorative hospital landscape with shaded paths, seasonal planting and spaces to pause, designed around the needs of patients, visitors and staff.",
+      "client": "Mousumi Bhattacharya",
+      "featured_rank": 6,
+      "images": [
+        {
+          "id": "landscape-0",
+          "caption": "Design visualisation · JIMSH Landscape",
+          "stage": "Rendered"
+        },
+        {
+          "id": "landscape-1",
+          "caption": "Design visualisation · JIMSH Landscape",
+          "stage": "Rendered"
+        },
+        {
+          "id": "landscape-2",
+          "caption": "Design visualisation · JIMSH Landscape",
+          "stage": "Rendered"
+        },
+        {
+          "id": "landscape-3",
+          "caption": "Design visualisation · JIMSH Landscape",
+          "stage": "Rendered"
+        },
+        {
+          "id": "landscape-4",
+          "caption": "Design visualisation · JIMSH Landscape",
+          "stage": "Rendered"
+        },
+        {
+          "id": "landscape-5",
+          "caption": "Design visualisation · JIMSH Landscape",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/landscape/"
+    },
+    {
+      "slug": "rudrani-apartments",
+      "title": "Rudrani Apartments",
+      "type": "Residential",
+      "location": "Location on request",
+      "year": 2023,
+      "status": "Rendered",
+      "cover": "small-kitchen-design-ideas-0",
+      "description": "A residential development that balances community life with individual comfort, giving natural light and ventilation a central role in its planning.",
+      "client": "Biswajit Chakraborty",
+      "featured_rank": 7,
+      "images": [
+        {
+          "id": "small-kitchen-design-ideas-0",
+          "caption": "Design visualisation · Rudrani Apartments",
+          "stage": "Rendered"
+        },
+        {
+          "id": "small-kitchen-design-ideas-1",
+          "caption": "Design visualisation · Rudrani Apartments",
+          "stage": "Rendered"
+        },
+        {
+          "id": "small-kitchen-design-ideas-2",
+          "caption": "Design visualisation · Rudrani Apartments",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/small-kitchen-design-ideas/"
+    },
+    {
+      "slug": "panchayat-samiti-bangaon",
+      "title": "Panchayat Samiti Office",
+      "type": "Workplace",
+      "location": "Bangaon, West Bengal",
+      "year": 2023,
+      "status": "Rendered",
+      "cover": "bdo-0",
+      "description": "A welcoming civic workplace. Warm timber, a clear plan and a distinct regional identity give everyday administration a thoughtful setting.",
+      "client": "Tapas Dutta",
+      "featured_rank": 8,
+      "images": [
+        {
+          "id": "bdo-0",
+          "caption": "Design visualisation · Panchayat Samiti Office",
+          "stage": "Rendered"
+        },
+        {
+          "id": "bdo-1",
+          "caption": "Design visualisation · Panchayat Samiti Office",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/bdo/"
+    },
+    {
+      "slug": "elegant-bedrooms",
+      "title": "Elegant Bedrooms",
+      "type": "Interiors",
+      "location": "Kolkata, West Bengal",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "bedroom-0",
+      "description": "A collection of quiet retreats, bringing together soft textures, considered lighting and integrated furniture for unhurried everyday living.",
+      "client": "Ganapati Construction",
+      "featured_rank": 9,
+      "images": [
+        {
+          "id": "bedroom-0",
+          "caption": "Design visualisation · Elegant Bedrooms",
+          "stage": "Rendered"
+        },
+        {
+          "id": "bedroom-1",
+          "caption": "Design visualisation · Elegant Bedrooms",
+          "stage": "Rendered"
+        },
+        {
+          "id": "bedroom-2",
+          "caption": "Design visualisation · Elegant Bedrooms",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/bedroom/"
+    },
+    {
+      "slug": "serenity-villa",
+      "title": "Serenity Villa",
+      "type": "Residential",
+      "location": "Dhulagarh, West Bengal",
+      "year": 2025,
+      "status": "Rendered",
+      "cover": "serenity-villa-dhulaghar-0",
+      "description": "A Victorian-inspired bungalow with ornamental detailing and generous openings, exploring a classical language for a contemporary home.",
+      "client": "Mukul Maity",
+      "featured_rank": 10,
+      "images": [
+        {
+          "id": "serenity-villa-dhulaghar-0",
+          "caption": "Design visualisation · Serenity Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "serenity-villa-dhulaghar-1",
+          "caption": "Design visualisation · Serenity Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "serenity-villa-dhulaghar-2",
+          "caption": "Design visualisation · Serenity Villa",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/serenity-villa-dhulaghar/"
+    },
+    {
+      "slug": "skyline-edge",
+      "title": "Skyline Edge",
+      "type": "Residential",
+      "location": "Newtown, Kolkata",
+      "year": 2023,
+      "status": "Rendered",
+      "cover": "skyline-edge-0",
+      "description": "An exploration of vertical living in a growing neighbourhood, balancing a contemporary silhouette with practical, connected homes.",
+      "client": "Animesh Chatterjee",
+      "featured_rank": 11,
+      "images": [
+        {
+          "id": "skyline-edge-0",
+          "caption": "Design visualisation · Skyline Edge",
+          "stage": "Rendered"
+        },
+        {
+          "id": "skyline-edge-1",
+          "caption": "Design visualisation · Skyline Edge",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/skyline-edge/"
+    },
+    {
+      "slug": "prakurti-villa",
+      "title": "Prakurti Villa",
+      "type": "Residential",
+      "location": "Bagdogra, West Bengal",
+      "year": 2023,
+      "status": "Rendered",
+      "cover": "best-houseplants-0",
+      "description": "A holiday home with shaded verandas and expansive glazing. Natural materials and open living spaces establish a close relationship with the landscape.",
+      "client": "Dev Datta",
+      "featured_rank": 12,
+      "images": [
+        {
+          "id": "best-houseplants-0",
+          "caption": "Design visualisation · Prakurti Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "best-houseplants-1",
+          "caption": "Design visualisation · Prakurti Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "best-houseplants-2",
+          "caption": "Design visualisation · Prakurti Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "best-houseplants-3",
+          "caption": "Design visualisation · Prakurti Villa",
+          "stage": "Rendered"
+        },
+        {
+          "id": "best-houseplants-4",
+          "caption": "Design visualisation · Prakurti Villa",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/best-houseplants/"
+    },
+    {
+      "slug": "panchayat-samiti-purulia",
+      "title": "Panchayat Samiti · Purulia",
+      "type": "Workplace",
+      "location": "Purulia, West Bengal",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "livingroom-sofa-0",
+      "description": "A civic interior organised around clear circulation, usable daylight and durable materials, with an approachable character for the community it serves.",
+      "client": "Biswarup Maji",
+      "featured_rank": 13,
+      "images": [
+        {
+          "id": "livingroom-sofa-0",
+          "caption": "Design visualisation · Panchayat Samiti · Purulia",
+          "stage": "Rendered"
+        },
+        {
+          "id": "livingroom-sofa-1",
+          "caption": "Design visualisation · Panchayat Samiti · Purulia",
+          "stage": "Rendered"
+        },
+        {
+          "id": "livingroom-sofa-2",
+          "caption": "Design visualisation · Panchayat Samiti · Purulia",
+          "stage": "Rendered"
+        },
+        {
+          "id": "livingroom-sofa-3",
+          "caption": "Design visualisation · Panchayat Samiti · Purulia",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/livingroom-sofa/"
+    },
+    {
+      "slug": "shristi-vista",
+      "title": "Shristi Vista",
+      "type": "Residential",
+      "location": "Newtown, Kolkata",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "shristi-0",
+      "description": "An apartment development that puts efficient planning, natural light and ease of movement at the heart of urban living.",
+      "client": "G.S. Enterprise",
+      "featured_rank": 14,
+      "images": [
+        {
+          "id": "shristi-0",
+          "caption": "Design visualisation · Shristi Vista",
+          "stage": "Rendered"
+        },
+        {
+          "id": "shristi-1",
+          "caption": "Design visualisation · Shristi Vista",
+          "stage": "Rendered"
+        },
+        {
+          "id": "shristi-2",
+          "caption": "Design visualisation · Shristi Vista",
+          "stage": "Rendered"
+        },
+        {
+          "id": "shristi-3",
+          "caption": "Design visualisation · Shristi Vista",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/shristi/"
+    },
+    {
+      "slug": "ganapati-enclave",
+      "title": "Ganapati Enclave",
+      "type": "Visualisation",
+      "location": "Location on request",
+      "year": 2024,
+      "status": "Rendered",
+      "cover": "ganapati-0",
+      "description": "Three-dimensional floor plans make room relationships, proportions and furniture arrangements tangible before construction begins.",
+      "client": "Ganapati Constructions",
+      "featured_rank": 15,
+      "images": [
+        {
+          "id": "ganapati-0",
+          "caption": "Design visualisation · Ganapati Enclave",
+          "stage": "Rendered"
+        },
+        {
+          "id": "ganapati-1",
+          "caption": "Design visualisation · Ganapati Enclave",
+          "stage": "Rendered"
+        },
+        {
+          "id": "ganapati-2",
+          "caption": "Design visualisation · Ganapati Enclave",
+          "stage": "Rendered"
+        },
+        {
+          "id": "ganapati-3",
+          "caption": "Design visualisation · Ganapati Enclave",
+          "stage": "Rendered"
+        },
+        {
+          "id": "ganapati-4",
+          "caption": "Design visualisation · Ganapati Enclave",
+          "stage": "Rendered"
+        },
+        {
+          "id": "ganapati-5",
+          "caption": "Design visualisation · Ganapati Enclave",
+          "stage": "Rendered"
+        }
+      ],
+      "source": "https://archstudios.co.in/portfolio/ganapati/"
+    }
+  ],
+  "services": [
+    {
+      "slug": "architecture",
+      "title": "Architecture",
+      "number": "01",
+      "summary": "Thoughtful buildings, from the first line to the final detail.",
+      "description": "We start with how you want to live and work. Through site studies, spatial planning and careful detailing, we develop a building that belongs to its place and supports the people who use it.",
+      "deliverables": [
+        "Site and context studies",
+        "Concept design and spatial planning",
+        "Plans, sections and elevations",
+        "Working drawings and design coordination"
+      ],
+      "type": "Residential"
+    },
+    {
+      "slug": "interior-design",
+      "title": "Interior design",
+      "number": "02",
+      "summary": "Spaces that feel as good as they look.",
+      "description": "Materials, light, colour and furniture come together around your everyday routines. We plan interiors with a clear purpose, a comfortable scale and a character that feels like you.",
+      "deliverables": [
+        "Space planning and furniture layouts",
+        "Material and colour palettes",
+        "Lighting and joinery design",
+        "Design development and coordination"
+      ],
+      "type": "Interiors"
+    },
+    {
+      "slug": "landscape",
+      "title": "Landscape design",
+      "number": "03",
+      "summary": "A closer connection to the world outside.",
+      "description": "We consider shade, movement, planting and the changing seasons to make outdoor spaces that invite people to spend time in them. Each landscape responds to its setting and the life around it.",
+      "deliverables": [
+        "Landscape concepts and masterplans",
+        "Planting strategies",
+        "Hardscape and pathway design",
+        "Outdoor lighting concepts"
+      ],
+      "type": "Landscape"
+    },
+    {
+      "slug": "visualisation",
+      "title": "3D visualisation",
+      "number": "04",
+      "summary": "See the possibilities before they take shape.",
+      "description": "From a single room to a complete development, our visual studies make design decisions easier to understand. Explore proportions, finishes and atmosphere before committing to the next stage.",
+      "deliverables": [
+        "Exterior and interior renderings",
+        "Three-dimensional floor plans",
+        "Material and lighting studies",
+        "Design presentation imagery"
+      ],
+      "type": "Visualisation"
+    },
+    {
+      "slug": "project-management",
+      "title": "Project management",
+      "number": "05",
+      "summary": "A considered path from design to delivery.",
+      "description": "We help coordinate the people, decisions and details that turn a design into a built space. Clear communication keeps the design intent visible as a project takes shape on site.",
+      "deliverables": [
+        "Project planning and coordination",
+        "Design and contractor liaison",
+        "Material review and site observations",
+        "Progress and handover coordination"
+      ],
+      "type": "Workplace"
+    },
+    {
+      "slug": "urban-design",
+      "title": "Urban design & planning",
+      "number": "06",
+      "summary": "Places that bring people together.",
+      "description": "We look beyond individual buildings to the streets, open spaces and networks that connect them. Our approach considers movement, identity and the long-term life of a neighbourhood.",
+      "deliverables": [
+        "Context and connectivity studies",
+        "Development frameworks",
+        "Public realm concepts",
+        "Masterplanning and urban design"
+      ],
+      "type": "Residential"
+    },
+    {
+      "slug": "graphic-design",
+      "title": "Graphic design",
+      "number": "07",
+      "summary": "An identity, clearly expressed.",
+      "description": "We translate a brand’s character into clear visual communication, connecting its identity across print, digital touchpoints and the physical spaces it inhabits.",
+      "deliverables": [
+        "Brand identity concepts",
+        "Print and digital graphics",
+        "Environmental graphics",
+        "Signage and wayfinding"
+      ],
+      "type": "Hospitality"
+    }
+  ],
+  "journals": [
+    {
+      "slug": "the-making-of-a-quiet-home",
+      "title": "The making of a quiet home",
+      "category": "Design notes",
+      "readTime": "3 min read",
+      "image": "importance-of-lighting-in-interior-design-2",
+      "summary": "On light, texture and the details that make a space feel like your own.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A quiet home begins with attention. Before choosing a finish or a piece of furniture, consider the moments a room needs to support: an early cup of tea, a conversation, a place to read without interruption."
+        },
+        {
+          "type": "heading",
+          "text": "Let light lead"
+        },
+        {
+          "type": "paragraph",
+          "text": "Observe a room at different times of day. The path of daylight can help determine where to sit, where to work and where a softer, sheltered corner might belong. Artificial light works best when it supports those rhythms."
+        },
+        {
+          "type": "quote",
+          "text": "Comfort is often found in the details you stop noticing."
+        },
+        {
+          "type": "heading",
+          "text": "Build a material conversation"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Begin with a small palette of materials that feel comfortable together.",
+            "Balance smooth finishes with tactile surfaces.",
+            "Give everyday objects a practical place to live.",
+            "Leave enough space for a room to change with you."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The aim is not an empty room. It is a considered one, where each decision makes daily life a little more natural."
+        }
+      ]
+    },
+    {
+      "slug": "designing-with-the-landscape",
+      "title": "When landscape leads the way",
+      "category": "In practice",
+      "readTime": "4 min read",
+      "image": "ozark-hotels-forest-folklore-2",
+      "summary": "Why the spaces between buildings deserve just as much care.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A site is never a blank page. Existing trees, the slope of the ground and the way people already move through a place all offer clues. Listening to those clues is the first act of landscape design."
+        },
+        {
+          "type": "heading",
+          "text": "Make room for a slower pace"
+        },
+        {
+          "type": "paragraph",
+          "text": "A path can do more than connect two destinations. Its width, shade and changing views can invite someone to pause. Seating at the edge of a garden offers a different experience from seating in its centre."
+        },
+        {
+          "type": "quote",
+          "text": "Good outdoor spaces leave room for life to happen."
+        },
+        {
+          "type": "heading",
+          "text": "Think beyond the opening day"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Consider how planting will grow and change through the seasons.",
+            "Plan for comfortable shade and accessible routes.",
+            "Match material choices to climate and maintenance needs.",
+            "Connect indoor spaces with useful, welcoming outdoor areas."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At its best, a landscape feels settled in its surroundings. It supports both the everyday needs of its visitors and the longer life of the place."
+        }
+      ]
+    }
+  ]
+}
